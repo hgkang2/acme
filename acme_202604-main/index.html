@@ -10,39 +10,17 @@
       href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
       rel="stylesheet"
     />
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/common.css" />
     <link rel="stylesheet" href="css/index.css" />
   </head>
 
   <body>
-    <header>
-      <div class="container d-flex justify-content-between align-items-center">
-        <h1 class="logo">
-          <a href="index.html">
-            <img src="images/logo.png" alt="acme logo" />
-            <span class="hidden">ACME</span>
-          </a>
-        </h1>
-        <nav>
-          <ul class="d-flex align-items-center">
-            <li>
-              <a href="index.html" class="text-nav">home</a>
-              /
-              <a href="about.html" class="text-nav">about</a>
-            </li>
-            <li>
-              <a href="signin.html" class="btn btn-secondary"
-                ><span class="material-icons">lock</span>sign in</a
-              >
-            </li>
-            <li>
-              <a href="signup.html" class="btn btn-primary">sign up for free</a>
-            </li>
-          </ul>
-        </nav>
-      </div>
-    </header>
+    <header></header>
+
     <main>
       <section class="hero inner-top-pd">
         <div class="container d-flex flex-column align-items-center g-1">
@@ -61,8 +39,9 @@
             </div>
             <h3 class="text-heading-s">This is a feature title</h3>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas labore minima totam
-              incidunt exercitationem officia corrupti debitis rem porro.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+              labore minima totam incidunt exercitationem officia corrupti
+              debitis rem porro.
             </p>
           </li>
           <li>
@@ -71,8 +50,9 @@
             </div>
             <h3 class="text-heading-s">This is a feature title</h3>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas labore minima totam
-              incidunt exercitationem officia corrupti debitis rem porro.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+              labore minima totam incidunt exercitationem officia corrupti
+              debitis rem porro.
             </p>
           </li>
           <li>
@@ -81,8 +61,9 @@
             </div>
             <h3 class="text-heading-s">This is a feature title</h3>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas labore minima totam
-              incidunt exercitationem officia corrupti debitis rem porro.
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
+              labore minima totam incidunt exercitationem officia corrupti
+              debitis rem porro.
             </p>
           </li>
         </ul>
@@ -94,8 +75,8 @@
           <li>
             <blockquote>
               <p>
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum accusantium nulla
-                qui debitis dicta mollitia!
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum
+                accusantium nulla qui debitis dicta mollitia!
               </p>
             </blockquote>
             <small>john doe</small>
@@ -103,8 +84,8 @@
           <li>
             <blockquote>
               <p>
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum accusantium nulla
-                qui debitis dicta mollitia!
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum
+                accusantium nulla qui debitis dicta mollitia!
               </p>
             </blockquote>
             <small>jane</small>
@@ -112,8 +93,8 @@
           <li>
             <blockquote>
               <p>
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum accusantium nulla
-                qui debitis dicta mollitia!
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum
+                accusantium nulla qui debitis dicta mollitia!
               </p>
             </blockquote>
             <small>tomas</small>
@@ -129,15 +110,27 @@
       <section class="cta inner-pd d-flex flex-column align-items-center g-2">
         <div class="content d-flex flex-column g-1">
           <h3 class="text-body-l">It's awesome. And it's FREE!</h3>
-          <p class="text-body-m-plus">No hidden fees, no credit card required</p>
+          <p class="text-body-m-plus">
+            No hidden fees, no credit card required
+          </p>
         </div>
         <a href="#" class="btn btn-primary big">sign up for free</a>
       </section>
     </main>
-    <footer class="inner-pd d-flex flex-column align-items-center g-1">
-      <p>&copy; 2014. All rights reserved. Questions?</p>
-      <p>Email us at <a href="#" class="text-link">office@product.com</a></p>
-    </footer>
+
+    <footer class="inner-pd d-flex flex-column align-items-center g-1"></footer>
+
     <script src="js/main.js"></script>
+
+    <script type="module">
+      import { loadHeader } from "./js/module/header.js";
+      import { loadFooter } from "./js/module/footer.js";
+
+      // DOM이 준비되면 실행합니다.
+      document.addEventListener("DOMContentLoaded", () => {
+        loadHeader();
+        loadFooter();
+      });
+    </script>
   </body>
 </html>
