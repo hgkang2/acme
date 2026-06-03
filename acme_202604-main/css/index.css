@@ -41,3 +41,36 @@
   font-weight: 300;
   text-transform: uppercase;
 }
+/* 포트폴리오 아이템 전용 (이미지 정렬 및 크기 제어) */
+.portfolio-item img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* 페이지네이션 컨테이너 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: calc(var(--base-unit) * 1.5);
+}
+
+/* 페이저 점(Dot) 기본 스타일 */
+.pager {
+  width: 12px;
+  height: 12px;
+  background-color: var(--super--light--gray);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 0.3s ease;
+}
+
+/* 페이저 활성화(Active) 스타일 - 포인트 컬러인 primary 적용 */
+.pager.active {
+  background-color: var(--primary);
+  width: 24px; /* 활성화되었을 때 가로로 살짝 길어지는 트렌디한 효과 (선택사항) */
+  border-radius: 6px;
+}
